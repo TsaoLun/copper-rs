@@ -100,6 +100,9 @@ default-members = [
 ]
 
 resolver = "2"
+# This allows compatibility with burn 0.20.1+ which requires quote 1.0.42+
+[patch.crates-io]
+serialport = { path = "serialport-rs" }
 
 [profile.release]
 debug = 2
